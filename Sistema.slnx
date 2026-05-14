@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Sistem4.Web/Sistem4.Web.csproj" />
+  <Project Path="Sistema.Datos/Sistema.Datos.csproj" />
+  <Project Path="Sistema.Entidades/Sistema.Entidades.csproj" />
+  <Project Path="Sistema.Web/Sistema.Web.fsproj" />
+</Solution>
